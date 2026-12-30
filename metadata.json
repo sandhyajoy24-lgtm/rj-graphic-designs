@@ -1,0 +1,6 @@
+{
+  "name": "RJ Graphic Designs",
+  "description": "Portfolio and editable admin dashboard for RJ Graphic Designs by Kothapalli Sandhya — AI videos, video editing, menu cards, logo designs, website designing, and social media page management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
